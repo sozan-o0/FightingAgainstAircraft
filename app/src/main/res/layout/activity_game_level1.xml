@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.example.finalproject.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/topHud"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layoutDirection="ltr"
+        android:background="#66000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/hudLeftSide"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:paddingEnd="4dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnPause"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <TextView
+                android:id="@+id/txtGameLevel"
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="ئاست ١"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <ImageView
+                android:id="@+id/heart1"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/heart_red"/>
+
+            <ImageView
+                android:id="@+id/heart2"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/heart_red"/>
+
+            <ImageView
+                android:id="@+id/heart3"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/heart_red"/>
+
+            <TextView
+                android:id="@+id/txtEnemyCount"
+                android:layout_width="42dp"
+                android:layout_height="wrap_content"
+                android:text="٠/٥"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="🪙"
+                android:textSize="15sp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/txtCoins"
+                android:layout_width="45dp"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/txtScore"
+                android:layout_width="55dp"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_marginEnd="8dp"
+            android:background="@null"
+            android:contentDescription="pause"
+            android:scaleType="fitCenter"
+            android:src="@drawable/pause"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- PAUSE overlay -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/pauseLayout"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:cardBackgroundColor="#DDFFFFFF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/txtPauseTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⏸ وەستاوە"
+                android:textColor="#1A3263"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <FrameLayout
+                android:id="@+id/btnResume"
+                android:layout_width="220dp"
+                android:layout_height="52dp"
+                android:layout_marginBottom="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC43A047"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtResumeText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="▶️ بەردەوامبە"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnPauseRestart"
+                android:layout_width="220dp"
+                android:layout_height="52dp"
+                android:layout_marginBottom="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC1565C0"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtPauseRestartText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🔄 دەستپێبکەرەوە"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnPauseMenu"
+                android:layout_width="220dp"
+                android:layout_height="52dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC880E4F"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtPauseMenuText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🏠 مێنیوی سەرەکی"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- GAME OVER overlay -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/gameOverLayout"
+        android:layout_width="310dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:cardBackgroundColor="#DDFFFFFF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/txtLoseTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😢 دەرنەچوویت!"
+                android:textColor="#C62828"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/txtLoseLevel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="ئاست ١"
+                android:textColor="#1A3263"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/txtLoseScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="ئامارەکەت: ٠"
+                android:textColor="#1A3263"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="12dp"
+                android:background="#66FFFFFF"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/coin"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/txtLoseCoins"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="سکەکانت: ٠"
+                    android:textColor="#B8860B"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="6dp" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/btnContinue"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="16dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC43A047"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtContinueCost"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="بەردەوامبە 🪙 ١٠"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnRestart"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC1565C0"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtRestartText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🔄 دەستپێبکەرەوە"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnMainMenu"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC6A1B9A"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtMainMenuText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🏠 مێنیوی سەرەکی"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- WIN overlay -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/winLayout"
+        android:layout_width="310dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:cardBackgroundColor="#DDFFFFFF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/txtWinTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏆 براوە بوویت!"
+                android:textColor="#B8860B"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/txtWinScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="ئامارەکەت: ٠"
+                android:textColor="#1A3263"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/txtWinCoins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="🪙 سکە: ٠"
+                android:textColor="#B8860B"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <FrameLayout
+                android:id="@+id/btnNextLevel"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="20dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC43A047"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtNextLevelText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="▶️ ئاستی دواتر"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnWinStore"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC1565C0"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtWinStoreText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🏪 فرۆشگا"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnWinLevels"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC6A1B9A"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtWinLevelsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="📋 ئاستەکان"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnWinMenu"
+                android:layout_width="240dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="#CC880E4F"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtWinMenuText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="🏠 مێنیوی سەرەکی"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </FrameLayout>
+        </LinearLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- POWER CHOICE BOX -->
+    <FrameLayout
+        android:id="@+id/powerChoiceLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="310dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="10dp"
+            app:cardBackgroundColor="#EEFFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="22dp">
+
+                <TextView
+                    android:id="@+id/txtPowerChoiceTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="یارمەتی هەڵبژێرە"
+                    android:textColor="#1A3263"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"/>
+
+                <FrameLayout
+                    android:id="@+id/btnUseHeart"
+                    android:layout_width="230dp"
+                    android:layout_height="52dp"
+                    android:background="#CC43A047"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:id="@+id/txtUseHeart"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="❤️ ژیان (0)"
+                        android:textColor="#FFFFFF"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:gravity="center"/>
+                </FrameLayout>
+
+
+                <FrameLayout
+                    android:id="@+id/btnNoPower"
+                    android:layout_width="230dp"
+                    android:layout_height="52dp"
+                    android:background="#CCEF5350"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/txtNoPower"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="نەخێر"
+                        android:textColor="#FFFFFF"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:gravity="center"/>
+                </FrameLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+</FrameLayout>

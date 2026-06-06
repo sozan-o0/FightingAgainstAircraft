@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/txtLevelsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="40dp"
+        android:text="ئاستەکان ✈️"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:shadowColor="#88000000"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="6"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="90dp"
+        android:scrollbars="none"
+        android:overScrollMode="always"
+        android:nestedScrollingEnabled="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="100dp"
+            android:paddingTop="10dp">
+
+            <!-- LEVEL 1 LEFT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:paddingStart="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel1"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ١">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud1"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel1"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ١"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l1" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l1" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l1" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 2 RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:paddingEnd="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel2"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٢">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud2"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel2"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٢"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l2" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l2" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l2" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 3 LEFT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:paddingStart="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel3"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٣">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud3"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel3"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٣"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l3" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l3" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l3" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 4 RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:paddingEnd="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel4"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٤">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud4"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel4"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٤"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l4" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l4" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l4" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 5 LEFT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:paddingStart="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel5"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٥">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud5"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel5"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٥"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l5" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l5" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l5" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 6 RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:paddingEnd="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel6"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٦">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud6"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel6"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٦"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l6" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l6" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l6" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 7 LEFT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:paddingStart="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel7"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٧">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud7"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel7"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٧"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l7" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l7" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l7" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 8 RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:paddingEnd="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel8"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٨">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud8"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel8"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٨"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l8" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l8" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l8" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 9 LEFT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:paddingStart="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel9"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ٩">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud9"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel9"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ٩"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l9" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l9" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l9" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LEVEL 10 RIGHT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:paddingEnd="30dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <FrameLayout
+                        android:id="@+id/btnLevel10"
+                        android:layout_width="140dp"
+                        android:layout_height="120dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="ئاستی ١٠">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/cloud10"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"/>
+
+                        <ImageView
+                            android:id="@+id/lockLevel10"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_lock"
+                            android:scaleType="fitCenter"
+                            android:contentDescription="@null"
+                            android:visibility="gone"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/txtLevel10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ئاستی ١٠"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#88000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="3"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="2dp">
+                        <ImageView android:id="@+id/star1_l10" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3"/>
+                        <ImageView android:id="@+id/star2_l10" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                        <ImageView android:id="@+id/star3_l10" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/star" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.3" android:layout_marginStart="2dp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Back button -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="80dp"
+        android:layout_height="70dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/home"
+        android:background="@null"
+        android:scaleType="fitCenter"
+        android:contentDescription="گەڕانەوە"/>
+
+</FrameLayout>
